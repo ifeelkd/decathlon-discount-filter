@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Decathlon Discount Filter",
+    "version": "1.0",
+    "description": "Decathlon India sale items above a chosen discount on one page, with wishlist, cart and sizes",
+    "permissions": [
+        "storage"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "*://decathlon.in/*",
+                "*://*.decathlon.in/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
